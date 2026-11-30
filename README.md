@@ -1,4 +1,4 @@
-# Olá, eu sou a Maria Eduarda
+# Olá, eu sou a Maria Eduarda!
 
 Análise de dados, automação e CI/CD. Brasília, DF.
 
