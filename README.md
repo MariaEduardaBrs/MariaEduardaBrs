@@ -14,4 +14,4 @@ Power BI · SQL · Excel · Python · GitHub Actions · n8n
 
 ## Contato
 
-[LinkedIn](www.linkedin.com/in/maria-eduarda-braga-dos-santos-771224246)
+[LinkedIn](https://www.linkedin.com/in/maria-eduarda-braga-dos-santos-771224246/) · mariaeduardabragaa@icloud.com
